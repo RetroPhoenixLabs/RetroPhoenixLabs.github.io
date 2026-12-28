@@ -1,6 +1,6 @@
-# Pages publiques de RetroPhoenix Labs
+# RetroPhoenix Labs public pages
 
-Politique de confidentialité et assistance des jeux, demandées par l'App Store et Google Play. Ne mettre ici que ce qui peut être public.
+Privacy policies and support pages for the games, required by the App Store and Google Play. Only put here what can be public.
 
-- `phoenix-soccer-1990/confidentialite.html`
-- `phoenix-soccer-1990/assistance.html`
+- `phoenix-soccer-1990/confidentialite.html`: privacy policy, in French and English
+- `phoenix-soccer-1990/assistance.html`: support, in French and English
