@@ -2,5 +2,7 @@
 
 Privacy policies and support pages for the games, required by the App Store and Google Play. Only put here what can be public.
 
-- `phoenix-soccer-1990/confidentialite.html`: privacy policy, in French and English
-- `phoenix-soccer-1990/assistance.html`: support, in French and English
+Pages are in English by default, with French, Spanish and German translations in `fr/`, `es/` and `de/`.
+
+- `phoenix-soccer-1990/privacy.html`: privacy policy
+- `phoenix-soccer-1990/support.html`: support
