@@ -52,7 +52,7 @@ function sparks(canvas) {
   const wide = matchMedia('(min-width: 761px)'), l = [];
   animate(canvas, (dt, g, w, h) => {
     const [x, y, r] = (wide.matches ? canvas.dataset.wide : canvas.dataset.square).split(' ').map(v => v / 100 * w), u = r / 5;
-    if (l.length < 46) { const a = Math.random() * 6.3; l.push({ x: x + Math.cos(a) * r, y: y + Math.sin(a) * r, vx: -r * (.6 + Math.random() * 2.4), vy: r * (Math.random() * 1.1 - .35), s: u * (.35 + Math.random() * .7), life: Math.random() * .5 + .5, c: ['#ffd23f', '#ff8a24', '#fff3a8'][Math.random() * 3 | 0] }); }
+    if (l.length < 70) { const a = Math.random() * 6.3; l.push({ x: x + Math.cos(a) * r, y: y + Math.sin(a) * r, vx: -r * (1 + Math.random() * 4), vy: r * (Math.random() * 1.1 - .35), s: u * (.6 + Math.random() * .9), life: Math.random() * .5 + .5, c: ['#ffd23f', '#ff8a24', '#fff3a8'][Math.random() * 3 | 0] }); }
     for (let i = l.length; i--;) {
       const q = l[i]; q.x += q.vx * dt; q.y += q.vy * dt; q.life -= dt * .6; if (q.life <= 0) { l.splice(i, 1); continue; }
       g.globalAlpha = Math.min(1, q.life * 2); g.fillStyle = q.c; g.fillRect(q.x, q.y, q.s, q.s);
