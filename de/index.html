@@ -21,6 +21,7 @@
 <link rel="icon" href="../assets/favicon.png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/site.css">
+<script src="../assets/site.js" defer></script>
 </head>
 <body id="top">
 <header><div class="in">
@@ -34,12 +35,17 @@
 <p>RetroPhoenix Labs ist ein kleines unabhängiges Spielestudio. Wir machen Spiele, wie wir sie von früher kennen: dicke Pixel, einfache Steuerung und eine Prise Wahnsinn.</p>
 <a class="btn" href="#game">Unser erstes Spiel ansehen</a>
 </div>
-<img src="../assets/logo.webp" width="900" height="868" alt="">
-</div></section>
-<picture class="art">
+<div class="phoenix"><img src="../assets/logo.webp" width="900" height="868" alt=""><canvas aria-hidden="true"></canvas></div>
+</div>
+<div class="grass" aria-hidden="true"><i></i></div>
+</section>
+<div class="art">
+<picture>
 <source media="(max-width:760px)" srcset="../assets/phoenix-soccer-1990-square.jpg" width="1000" height="997">
 <img src="../assets/phoenix-soccer-1990-wide.jpg" width="1920" height="823" alt="Phoenix Soccer 1990: Ein Spieler mit Umhang trifft einen brennenden Ball per Fallrückzieher vor vollem Stadion">
 </picture>
+<canvas class="sparks" data-wide="61.8 21.1 1.7" data-square="84.4 37.8 5" aria-hidden="true"></canvas>
+</div>
 <section class="game" id="game"><div class="in">
 <div class="two">
 <div>
@@ -52,9 +58,9 @@
 </div>
 </div>
 <ul class="shots">
-<li><img src="../assets/special-shot-de.webp" width="960" height="462" alt="" loading="lazy">Fülle die Leiste für einen Spezialschuss</li>
-<li><img src="../assets/bicycle-kick-de.webp" width="960" height="462" alt="" loading="lazy">Setze zum Fallrückzieher an</li>
-<li><img src="../assets/cup-de.webp" width="960" height="462" alt="" loading="lazy">Gewinne das Finale und hol den Pokal</li>
+<li><video src="../assets/special-shot-de.mp4" poster="../assets/special-shot-de.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Fülle die Leiste für einen Spezialschuss"></video>Fülle die Leiste für einen Spezialschuss</li>
+<li><video src="../assets/bicycle-kick-de.mp4" poster="../assets/bicycle-kick-de.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Setze zum Fallrückzieher an"></video>Setze zum Fallrückzieher an</li>
+<li><video src="../assets/cup-de.mp4" poster="../assets/cup-de.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Gewinne das Finale und hol den Pokal"></video>Gewinne das Finale und hol den Pokal</li>
 </ul>
 <nav aria-label="Phoenix Soccer 1990"><a href="../phoenix-soccer-1990/de/support.html">Hilfe</a><a href="../phoenix-soccer-1990/de/privacy.html">Datenschutz</a></nav>
 </div></section>

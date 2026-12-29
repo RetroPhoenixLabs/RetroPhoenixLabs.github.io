@@ -21,6 +21,7 @@
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
 </head>
 <body id="top">
 <header><div class="in">
@@ -34,12 +35,17 @@
 <p>RetroPhoenix Labs is a small independent game studio. We make the kind of games we grew up with: chunky pixels, simple controls and a little bit of madness.</p>
 <a class="btn" href="#game">See our first game</a>
 </div>
-<img src="assets/logo.webp" width="900" height="868" alt="">
-</div></section>
-<picture class="art">
+<div class="phoenix"><img src="assets/logo.webp" width="900" height="868" alt=""><canvas aria-hidden="true"></canvas></div>
+</div>
+<div class="grass" aria-hidden="true"><i></i></div>
+</section>
+<div class="art">
+<picture>
 <source media="(max-width:760px)" srcset="assets/phoenix-soccer-1990-square.jpg" width="1000" height="997">
 <img src="assets/phoenix-soccer-1990-wide.jpg" width="1920" height="823" alt="Phoenix Soccer 1990: a player in a cape strikes a flaming ball with a bicycle kick in front of a packed stadium">
 </picture>
+<canvas class="sparks" data-wide="61.8 21.1 1.7" data-square="84.4 37.8 5" aria-hidden="true"></canvas>
+</div>
 <section class="game" id="game"><div class="in">
 <div class="two">
 <div>
@@ -52,9 +58,9 @@
 </div>
 </div>
 <ul class="shots">
-<li><img src="assets/special-shot-en.webp" width="960" height="462" alt="" loading="lazy">Fill your gauge for a special shot</li>
-<li><img src="assets/bicycle-kick-en.webp" width="960" height="462" alt="" loading="lazy">Go for the bicycle kick</li>
-<li><img src="assets/cup-en.webp" width="960" height="462" alt="" loading="lazy">Win the final and lift the cup</li>
+<li><video src="assets/special-shot-en.mp4" poster="assets/special-shot-en.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Fill your gauge for a special shot"></video>Fill your gauge for a special shot</li>
+<li><video src="assets/bicycle-kick-en.mp4" poster="assets/bicycle-kick-en.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Go for the bicycle kick"></video>Go for the bicycle kick</li>
+<li><video src="assets/cup-en.mp4" poster="assets/cup-en.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Win the final and lift the cup"></video>Win the final and lift the cup</li>
 </ul>
 <nav aria-label="Phoenix Soccer 1990"><a href="phoenix-soccer-1990/support.html">Support</a><a href="phoenix-soccer-1990/privacy.html">Privacy</a></nav>
 </div></section>

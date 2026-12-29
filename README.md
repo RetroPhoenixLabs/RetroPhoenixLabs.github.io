@@ -5,7 +5,7 @@ The studio page, plus the privacy policies and support pages required by the App
 Pages are in English by default, with French, Spanish and German translations in `fr/`, `es/` and `de/`. Plain HTML, no build step: change a text in all four languages.
 
 - `index.html`: studio page
-- `assets/`: stylesheet, images and fonts (Jersey 15 and Barlow, SIL Open Font License)
+- `assets/`: stylesheet, script (animations only, the page works without it), images, gameplay videos and fonts (Jersey 15 and Barlow, SIL Open Font License)
 - `phoenix-soccer-1990/privacy.html`: privacy policy
 - `phoenix-soccer-1990/support.html`: support
 
