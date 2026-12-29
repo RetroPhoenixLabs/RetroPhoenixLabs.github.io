@@ -1,5 +1,9 @@
 # Settings for the Apache server of retrophoenixlabs.ch (GitHub Pages ignores this file)
 # Files in assets/ keep the same content for ever: give a changed file a new name
+<IfModule mod_mime.c>
+AddType image/webp .webp
+AddType font/woff2 .woff2
+</IfModule>
 <IfModule mod_expires.c>
 ExpiresActive On
 ExpiresByType image/webp "access plus 1 year"
