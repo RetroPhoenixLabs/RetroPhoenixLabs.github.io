@@ -1,0 +1,18 @@
+# Settings for the Apache server of retrophoenixlabs.ch (GitHub Pages ignores this file)
+# Files in assets/ keep the same content for ever: give a changed file a new name
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 1 year"
+ExpiresByType image/jpeg "access plus 1 year"
+ExpiresByType image/png "access plus 1 year"
+ExpiresByType video/mp4 "access plus 1 year"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType application/font-woff2 "access plus 1 year"
+ExpiresByType text/javascript "access plus 1 year"
+ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+# Addresses of the first version of the site
+<IfModule mod_alias.c>
+RedirectMatch 301 ^/(fr|es|de)(/|/index\.html)?$ https://retrophoenixlabs.ch/$1.html
+RedirectMatch 301 ^/phoenix-soccer-1990/(.*)$ https://retrophoenixlabs.github.io/phoenix-soccer-1990/$1
+</IfModule>

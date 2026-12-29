@@ -1,12 +1,10 @@
 # RetroPhoenix Labs website
 
-The studio page, plus the privacy policies and support pages required by the App Store and Google Play. Only put here what can be public. A push to `main` publishes.
+The studio site, https://retrophoenixlabs.ch, plus the privacy policies and support pages required by the App Store and Google Play. Only put here what can be public.
 
-Pages are in English by default, with French, Spanish and German translations in `fr/`, `es/` and `de/`. Plain HTML, no build step: change a text in all four languages.
+- `index.html`, `fr.html`, `es.html`, `de.html`, `sitemap.xml`: written by `python3 build/build.py`. Change the texts there and the styles in `build/site.css`, never in the pages.
+- `assets/`: images, videos, script (animations only, the page works without it) and fonts (Jersey 15 and Barlow, SIL Open Font License). Browsers keep these files for a year, so give a changed file a new name.
+- `.htaccess`: cache times and redirects from the first version's addresses, for the Apache server of retrophoenixlabs.ch.
+- `phoenix-soccer-1990/`: privacy and support pages, served from https://retrophoenixlabs.github.io/phoenix-soccer-1990/. The game and the store pages link to them: never move them. Identical to `store/site/` in the game repository.
 
-- `index.html`: studio page
-- `assets/`: stylesheet, script (animations only, the page works without it), images, gameplay videos and fonts (Jersey 15 and Barlow, SIL Open Font License)
-- `phoenix-soccer-1990/privacy.html`: privacy policy
-- `phoenix-soccer-1990/support.html`: support
-
-The `phoenix-soccer-1990/` addresses are used by the game and the store pages: never move them. The folder stays identical to `store/site/` in the game repository.
+retrophoenixlabs.ch is updated by FTP with everything except `build/`, `phoenix-soccer-1990/` and this file. The host allows 10 MB in all. A push to `main` also publishes a copy on GitHub Pages.

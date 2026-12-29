@@ -17,7 +17,8 @@ function animate(canvas, draw) {
 }
 
 function phoenix(box) {
-  const img = box.querySelector('img'), canvas = box.querySelector('canvas'), N = 30, embers = [];
+  const pic = box.querySelector('img'), img = Object.assign(document.createElement('canvas'), { width: 800, height: 772 }), canvas = box.querySelector('canvas'), N = 30, embers = [];
+  img.getContext('2d').drawImage(pic, 0, 0, img.width, img.height);  // a fixed size, whichever file the browser chose
   let t = 0, tiles = [];
   const reset = () => {
     t = 0; tiles = [];
@@ -27,11 +28,11 @@ function phoenix(box) {
   reset();
   animate(canvas, (dt, g, w, h) => {
     t += dt; g.imageSmoothingEnabled = true;
-    const m = w * .1, iw = w - 2 * m, ih = iw * img.naturalHeight / img.naturalWidth, top = h - ih - m * .5;
+    const m = w * .1, iw = w - 2 * m, ih = iw * img.height / img.width, top = h - ih - m * .5;
     const bob = t > 2.2 ? Math.round(Math.sin((t - 2.2) * 1.8) * 2) * 3 : 0;   // moves in steps, like a sprite
     if (t > 2) g.drawImage(img, m, top + bob, iw, ih);
     else {
-      const sw = img.naturalWidth / N, sh = img.naturalHeight / N, tw = iw / N, th = ih / N;
+      const sw = img.width / N, sh = img.height / N, tw = iw / N, th = ih / N;
       for (const q of tiles) {
         const k = Math.min(1, Math.max(0, (t - q.wait) / .65)); if (!k) continue;
         const e = (1 - k) ** 3;
