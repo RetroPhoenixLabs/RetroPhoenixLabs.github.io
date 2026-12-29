@@ -15,8 +15,9 @@ ExpiresByType application/font-woff2 "access plus 1 year"
 ExpiresByType text/javascript "access plus 1 year"
 ExpiresByType application/javascript "access plus 1 year"
 </IfModule>
-# Addresses of the first version of the site
+# Addresses of the first version of the site, and the short address of the privacy policy
 <IfModule mod_alias.c>
 RedirectMatch 301 ^/(fr|es|de)(/|/index\.html)?$ https://retrophoenixlabs.ch/$1.html
+RedirectMatch 302 ^/privacy(/|/index\.html)?$ https://retrophoenixlabs.github.io/phoenix-soccer-1990/privacy.html
 RedirectMatch 301 ^/phoenix-soccer-1990/(.*)$ https://retrophoenixlabs.github.io/phoenix-soccer-1990/$1
 </IfModule>
