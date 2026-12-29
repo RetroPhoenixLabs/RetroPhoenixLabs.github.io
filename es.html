@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetroPhoenix Labs: estudio independiente de juegos arcade retro</title>
+<meta name="description" content="RetroPhoenix Labs es un pequeño estudio de juegos independiente. Primer juego: Phoenix Soccer 1990, un juego de fútbol arcade retro, próximamente en iPhone, iPad y Android.">
+<meta name="theme-color" content="#ffeedd">
+<link rel="canonical" href="https://retrophoenixlabs.ch/es.html">
+<link rel="alternate" hreflang="en" href="https://retrophoenixlabs.ch/">
+<link rel="alternate" hreflang="fr" href="https://retrophoenixlabs.ch/fr.html">
+<link rel="alternate" hreflang="es" href="https://retrophoenixlabs.ch/es.html">
+<link rel="alternate" hreflang="de" href="https://retrophoenixlabs.ch/de.html">
+<link rel="alternate" hreflang="x-default" href="https://retrophoenixlabs.ch/">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" href="assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/jersey-15.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/barlow-500.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Jersey 15";src:url(assets/jersey-15.woff2) format("woff2");font-display:swap}@font-face{font-family:Barlow;font-weight:500;src:url(assets/barlow-500.woff2) format("woff2");font-display:swap}@font-face{font-family:Barlow;font-weight:700;src:url(assets/barlow-700.woff2) format("woff2");font-display:swap}:root{color-scheme:light;--cream:#ffeedd;--wine:#5e0014;--ink:#2a0608;--orange:#ff6600;--gap:max(5vw,20px)}*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:500 1.125rem/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:.2em}a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}h1,h2{margin:0 0 1rem;font:400 clamp(2.6rem,6vw,4.4rem)/.95 "Jersey 15",ui-monospace,monospace;text-wrap:balance}h2{font-size:clamp(2.2rem,4.5vw,3.2rem)}p{margin:0 0 1rem;max-width:34em}.in{max-width:1200px;margin:auto}header,section,footer{padding-inline:var(--gap)}header .in,footer .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 1.75rem}header{padding-block:.6rem}nav{display:flex;flex-wrap:wrap;gap:0 1.4rem}nav a,.brand,.top{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}nav a:hover{text-decoration:underline}nav [aria-current]{font-weight:700;text-decoration:underline;text-decoration-color:var(--orange);text-decoration-thickness:3px}.brand{font:400 1.7rem/1 "Jersey 15",ui-monospace,monospace;color:var(--wine)}.hero{padding-block:clamp(1rem,2vw,2rem) 0}.hero .in,.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(1.5rem,5vw,5rem);align-items:center}.hero h1{color:var(--wine)}.phoenix{position:relative;width:min(100%,480px);margin:auto;padding:0 8% 4%}.phoenix canvas{position:absolute;left:0;bottom:0;width:100%;height:112%}.phoenix.live img{opacity:0}.grass{--z:3;height:calc(46px*var(--z) + 14px);margin:clamp(.5rem,2vw,1.5rem) calc(var(--gap)*-1) 0;border-bottom:14px solid #4a8535;box-shadow:inset 0 -4px 0 #5c9c42;overflow:hidden}.grass i{display:block;width:calc(496px*var(--z));height:calc(46px*var(--z));overflow:hidden;will-change:transform;animation:cross 21s linear infinite}.grass b{display:block;height:calc(460px*var(--z));background:url(assets/runners.webp) 0 0/100% 100%;image-rendering:pixelated;will-change:transform;animation:legs .7s steps(10) infinite}@keyframes legs{to{transform:translateY(-100%)}}@keyframes cross{from{transform:translateX(-100%)}to{transform:translateX(100vw)}}.btn{display:inline-flex;align-items:center;min-height:52px;margin-top:.5rem;padding:.5rem 1.4rem;background:var(--orange);color:var(--ink);font-weight:700;text-decoration:none;box-shadow:0 5px 0 var(--wine)}.btn:hover{transform:translateY(2px);box-shadow:0 3px 0 var(--wine)}.art{position:relative}.art img{width:100%}.art canvas{position:absolute;inset:0;width:100%;height:100%}.game{background:var(--wine);color:var(--cream);padding-block:clamp(2.5rem,6vw,5rem)}.game .two{align-items:start}.soon{display:inline-block;margin:0 0 1.25rem;padding:.3rem .8rem;background:var(--orange);color:var(--ink);font-weight:700}.shots{display:grid;grid-template-columns:minmax(0,2.18fr) minmax(0,1fr);gap:1.25rem 1.5rem;margin:clamp(2rem,4vw,3rem) 0 1.5rem;padding:0;list-style:none}.shots li:first-child{grid-row:span 2}.shots video{display:block;width:100%;height:auto;margin-bottom:.5rem;cursor:pointer}.shots video:focus-visible{outline:3px solid var(--orange);outline-offset:3px}.studio{padding-block:clamp(2.5rem,6vw,5rem)}.studio .two{align-items:start}.studio h2{color:var(--wine)}.mail{font-weight:700;overflow-wrap:anywhere}footer{background:var(--ink);color:var(--cream);padding-block:1.25rem}@media(max-width:760px){.hero .in,.two,.shots{grid-template-columns:minmax(0,1fr)}.phoenix{width:72%;order:-1}.shots li:first-child{grid-row:auto}.grass{--z:2}.grass i{animation-duration:13s}.two{gap:1rem}.studio .two{gap:2.5rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grass i,.grass b{animation:none}}.game nav a{text-decoration:underline}</style>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RetroPhoenix Labs">
+<meta property="og:title" content="RetroPhoenix Labs: estudio independiente de juegos arcade retro">
+<meta property="og:description" content="RetroPhoenix Labs es un pequeño estudio de juegos independiente. Primer juego: Phoenix Soccer 1990, un juego de fútbol arcade retro, próximamente en iPhone, iPad y Android.">
+<meta property="og:url" content="https://retrophoenixlabs.ch/es.html">
+<meta property="og:image" content="https://retrophoenixlabs.ch/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://retrophoenixlabs.ch/#studio", "name": "RetroPhoenix Labs", "url": "https://retrophoenixlabs.ch/", "logo": "https://retrophoenixlabs.ch/assets/icon-192.png", "email": "info@retrophoenixlabs.ch", "foundingDate": "2026"}, {"@type": "WebSite", "name": "RetroPhoenix Labs", "url": "https://retrophoenixlabs.ch/", "inLanguage": ["en", "fr", "es", "de"], "publisher": {"@id": "https://retrophoenixlabs.ch/#studio"}}, {"@type": "VideoGame", "name": "Phoenix Soccer 1990", "description": "Un juego de fútbol arcade visto desde arriba, con dos botones y tiros que no respetan la física. Juega un partido rápido o lleva a tu equipo hasta la final.", "image": "https://retrophoenixlabs.ch/assets/share.jpg", "genre": ["Arcade", "Sports"], "gamePlatform": ["iOS", "Android"], "inLanguage": ["en", "fr", "es", "de"], "author": {"@id": "https://retrophoenixlabs.ch/#studio"}}]}</script>
+<script src="assets/site.js?v=2" defer></script>
+</head>
+<body id="top">
+<header><div class="in">
+<a class="brand" href="#top">RetroPhoenix Labs</a>
+<nav aria-label="Principal"><a href="#game">El juego</a><a href="#studio">El estudio</a><a href="#contact">Contacto</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="in">
+<div>
+<h1>Retro de corazón. Hecho con pasión.</h1>
+<p>RetroPhoenix Labs es un pequeño estudio de juegos independiente. Hacemos los juegos con los que crecimos: píxeles gordos, controles sencillos y una pizca de locura.</p>
+<a class="btn" href="#game">Ver nuestro primer juego</a>
+</div>
+<div class="phoenix"><img src="assets/logo-400.webp" srcset="assets/logo-400.webp 400w, assets/logo-800.webp 800w" sizes="(max-width:760px) 54vw, 400px" width="400" height="386" alt="Logotipo de RetroPhoenix Labs: un fénix de píxeles" fetchpriority="high"><canvas aria-hidden="true"></canvas></div>
+</div>
+<div class="grass" aria-hidden="true"><i><b></b></i></div>
+</section>
+<div class="art">
+<picture>
+<source media="(max-width:760px)" srcset="assets/cover-square-480.webp 480w, assets/cover-square-760.webp 760w, assets/cover-square-1100.webp 1100w" sizes="100vw" width="760" height="758">
+<img src="assets/cover-wide-1400.webp" srcset="assets/cover-wide-1000.webp 1000w, assets/cover-wide-1400.webp 1400w, assets/cover-wide-1920.webp 1920w" sizes="100vw" width="1920" height="823" alt="Phoenix Soccer 1990: un jugador con capa remata de chilena un balón en llamas ante un estadio lleno" fetchpriority="high">
+</picture>
+<canvas class="sparks" data-wide="61.8 21.1 1.7" data-square="84.4 37.8 5" aria-hidden="true"></canvas>
+</div>
+<section class="game" id="game"><div class="in">
+<div class="two">
+<div>
+<h2>Phoenix Soccer 1990</h2>
+<p class="soon">Próximamente en iPhone, iPad y Android</p>
+</div>
+<div>
+<p>Un juego de fútbol arcade visto desde arriba, con dos botones y tiros que no respetan la física. Juega un partido rápido o lleva a tu equipo hasta la final.</p>
+<p>18 equipos, cada uno con su tiro especial. Camerún suelta un león que ruge, Italia lanza un tomate que salpica a los defensas. Sin cuenta y sin conexión.</p>
+</div>
+</div>
+<ul class="shots">
+<li><video src="assets/special-shot.mp4" poster="assets/special-shot.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Phoenix Soccer 1990: Llena la barra para un tiro especial"></video>Llena la barra para un tiro especial</li>
+<li><video src="assets/bicycle-kick.mp4" poster="assets/bicycle-kick.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Phoenix Soccer 1990: Prueba la chilena"></video>Prueba la chilena</li>
+<li><video src="assets/cup.mp4" poster="assets/cup.webp" width="960" height="464" muted loop playsinline preload="none" tabindex="0" aria-label="Phoenix Soccer 1990: Gana la final y levanta la copa"></video>Gana la final y levanta la copa</li>
+</ul>
+<nav aria-label="Phoenix Soccer 1990"><a href="https://retrophoenixlabs.github.io/phoenix-soccer-1990/es/support.html">Ayuda de Phoenix Soccer 1990</a><a href="https://retrophoenixlabs.github.io/phoenix-soccer-1990/es/privacy.html">Política de privacidad</a></nav>
+</div></section>
+<section class="studio"><div class="in two">
+<div id="studio">
+<h2>El estudio</h2>
+<p>Empezamos en 2026. Phoenix Soccer 1990 es nuestra obra n.º 1, inspirada en los juegos retro que nos encantaban en los 90.</p>
+</div>
+<div id="contact">
+<h2>Escríbenos</h2>
+<p>¿Una pregunta, un error, una idea? Nos encantará leerte.</p>
+<a class="mail" href="mailto:info@retrophoenixlabs.ch">info@retrophoenixlabs.ch</a>
+</div>
+</div></section>
+</main>
+<footer><div class="in">
+<span>© 2026 RetroPhoenix Labs</span>
+<nav aria-label="Idioma"><a href="./" lang="en" hreflang="en">English</a><a href="fr.html" lang="fr" hreflang="fr">Français</a><a href="es.html" lang="es" hreflang="es" aria-current="page">Español</a><a href="de.html" lang="de" hreflang="de">Deutsch</a></nav>
+<a class="top" href="#top">Volver arriba</a>
+</div></footer>
+</body>
+</html>
